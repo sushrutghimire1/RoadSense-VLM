@@ -1,0 +1,5 @@
+python inference_flamingo.py --checkpoint_dir="[ADD_YOUR_CHECKPOINT_DIR_DOWNLOADED]" --image_root=[ADD_YOUR_IMAGE_DIR] --input_file="data/val.json"
+python evaluate_vlm_flamingo.py --results="[ADD_YOUR_RESULTS_FILE]" --image_root=[ADD_YOUR_IMAGE_DIR]
+
+python inference_smol.py --adapter=model_results/SMOL/final_checkpoint --image_root=[ADD_YOUR_IMAGE_DIR] --input="data/val.json"
+python evaluate_vlm_smol.py --image_root=[ADD_YOUR_IMAGE_DIR] --results="[ADD_YOUR_RESULTS_FILE]"
